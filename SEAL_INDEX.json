@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e459m-nonstationary-routing-2026-11-28": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e459m-nonstationary-routing-2026-11-28/",
+   "decision_id": "fd_a5c3db16e48743089ddfebf9",
+   "ip_flagged": 0,
+   "merkle_root": "25338f72aab6f6205d1a4648328e8aa4299edf39ce3e7de2a66448b6a33b3e82",
+   "seal_label": "OMEGA-000000776",
+   "seal_number": 776,
+   "sealed_at": "2026-11-28T14:12:36Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e459m_offline.py: exit 0 \u00b7 E459-M VERIFIED 169/169 checks; AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+  }
+ }
+}

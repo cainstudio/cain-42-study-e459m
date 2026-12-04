@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e459m-nonstationary-routing-2026-11-28",
+  "seal": "OMEGA-000000776",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-28T14:12:36Z",
+  "sealed_merkle_root": "25338f72aab6f6205d1a4648328e8aa4299edf39ce3e7de2a66448b6a33b3e82",
+  "root_matches": true,
+  "study_verdict": "NONSTATIONARY_GOVERNED_ROUTING_SUPPORTED"
+ }
+]
